@@ -1,0 +1,10 @@
+
+> sharpwave@1.0.0 start
+> next start -p 3112
+
+   ▲ Next.js 15.5.25
+   - Local:        http://localhost:3112
+   - Network:      http://10.132.237.45:3112
+
+ ✓ Starting...
+[Error: Could not find a production build in the '.next' directory. Try building your app with 'next build' before starting the production server. https://nextjs.org/docs/messages/production-start-no-build-id]

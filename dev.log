@@ -1,0 +1,16 @@
+
+> sharpwave@1.0.0 dev
+> next dev -p 3112
+
+   ▲ Next.js 15.5.25
+   - Local:        http://localhost:3112
+   - Network:      http://10.132.237.45:3112
+   - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling / ...
+ ✓ Compiled / in 13.6s (1832 modules)
+ GET / 200 in 14796ms
+ GET / 200 in 181ms
+ GET / 200 in 148ms
